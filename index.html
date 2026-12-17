@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FSM Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">FSM Simulator</div>
+        <span>Finite State Machine Visualizer</span>
+    </header>
+
+    <main class="container">
+
+        <section class="page-title">
+            <h1>Finite State Machine Simulator</h1>
+            <p>Buat, visualisasikan, dan simulasikan mesin DFA dan NFA.</p>
+        </section>
+
+        <section class="panel">
+            <h2>1. Definisi Mesin FSM</h2>
+
+            <label for="machineType">Jenis Mesin</label>
+            <select id="machineType">
+                <option value="DFA">DFA</option>
+                <option value="NFA">NFA</option>
+            </select>
+
+            <label for="fsmInput">Definisi FSM</label>
+            <textarea id="fsmInput" rows="10" placeholder="Masukkan definisi FSM di sini..."></textarea>
+
+            <button id="buildButton">Buat Mesin FSM</button>
+        </section>
+
+        <section class="panel">
+            <h2>2. Diagram State</h2>
+            <div id="diagram">
+                <p>Diagram FSM akan ditampilkan di sini.</p>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>3. Pengujian String</h2>
+
+            <label for="testString">Masukkan String</label>
+            <input type="text" id="testString" placeholder="Contoh: 101">
+
+            <div class="buttons">
+                <button id="startButton">Start / Reset</button>
+                <button id="backButton">Step Backward</button>
+                <button id="nextButton">Step Forward</button>
+                <button id="runButton">Run All</button>
+            </div>
+
+            <div id="simulation">
+                <p>Belum ada simulasi.</p>
+            </div>
+
+            <div id="result"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>FSM Simulator | Project Teori Bahasa dan Otomata</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
